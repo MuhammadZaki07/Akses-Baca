@@ -1,0 +1,6 @@
+{
+  "name": "AksesBaca",
+  "description": "Asisten aksesibilitas visual berbahasa Indonesia untuk membantu lansia dan penyandang gangguan penglihatan ringan memahami kemasan obat dan surat resmi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
